@@ -155,7 +155,7 @@ html {
 }
 
 .history-image {
-  background-image: linear-gradient(0deg, #080808aa, #0808081c), url("https://autoeletricajoaogualberto.com.br/wp-content/uploads/2024/10/elevadorclassico.png");
+  background-image: linear-gradient(0deg, #080808aa, #0808081c), url("assets/fachada.jpg");
 }
 
 .reviews {
@@ -383,6 +383,27 @@ a[href*="api.whatsapp.com"]:not(.whatsapp-float)::before {
   background: currentColor;
   -webkit-mask: url("whatsapp.svg") center / contain no-repeat;
   mask: url("whatsapp.svg") center / contain no-repeat;
+}
+
+.hero {
+  background-image: url("assets/fachada.jpg");
+}
+
+.history-image {
+  background-image: linear-gradient(0deg, #080808aa, #0808081c), url("assets/fachada.jpg");
+}
+
+.review-avatar {
+  display: grid;
+  width: 37px;
+  height: 37px;
+  flex: 0 0 37px;
+  place-items: center;
+  border-radius: 50%;
+  background: #ffde5a;
+  color: #1c1c1c;
+  font-size: 12px;
+  font-weight: 800;
 }
 
 .service-card > a[href*="api.whatsapp.com"] {
