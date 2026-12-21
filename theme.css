@@ -406,6 +406,21 @@ a[href*="api.whatsapp.com"]:not(.whatsapp-float)::before {
   font-weight: 800;
 }
 
+/* Restore the original site photos. */
+.hero {
+  background-image: linear-gradient(90deg, rgba(8, 8, 8, .96) 0%, rgba(8, 8, 8, .82) 44%, rgba(8, 8, 8, .28) 100%), linear-gradient(0deg, rgba(8, 8, 8, .38), transparent 60%), url("https://autoeletricajoaogualberto.com.br/wp-content/uploads/2024/11/cabecalho.png");
+  background-position: center 48%;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.history-image {
+  background-image: linear-gradient(0deg, #080808aa, #0808081c), url("https://autoeletricajoaogualberto.com.br/wp-content/uploads/2024/10/elevadorclassico.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
 .service-card > a[href*="api.whatsapp.com"] {
   width: 30px;
   height: 30px;
